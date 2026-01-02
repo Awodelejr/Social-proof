@@ -1,0 +1,165 @@
+* {
+  padding: 0;
+  margin: 0;
+  box-sizing: border-box;
+}
+:root {
+  /* color */
+  --Very-Dark-Magenta: hsl(300, 64%, 22%);
+  --Soft-Pink: hsl(333, 80%, 67%);
+  --Dark-Grayish-Magenta: hsl(303, 10%, 53%);
+  --Light-Grayish-Magenta: hsl(300, 24%, 96%);
+  --White: hsl(0, 0%, 100%);
+}
+@font-face {
+  font-family: "league-spartan", sans-serif;
+  src: url(./League_Spartan/LeagueSpartan-VariableFont_wght.ttf)
+    format("truetype");
+}
+body {
+  background-image: url(./images/bg-pattern-top-mobile.svg);
+  font-family: "league-spartan", sans-serif;
+}
+main {
+  padding: 2rem 1rem;
+}
+h1 {
+  color: var(--Very-Dark-Magenta);
+  text-align: center;
+  /* font-weight: bolder; */
+  margin: 1em auto;
+  width: 80%;
+}
+p {
+  text-align: center;
+  font-size: 0.9375rem;
+  width: 100%;
+  line-height: 1.5;
+  color: var(--Dark-Grayish-Magenta);
+  margin-bottom: 1em;
+}
+.first {
+  display: flex;
+  flex-direction: column;
+  gap: 1em;
+  margin: 2em 0;
+}
+.ratings {
+  background-color: var(--Light-Grayish-Magenta);
+  padding: 0.5em 2em;
+  border-radius: 0.5em;
+}
+.stars {
+  display: flex;
+  justify-content: space-between;
+  width: 50%;
+  margin: 0 auto;
+}
+.ratings p {
+  color: var(--Very-Dark-Magenta);
+  font-weight: 700;
+  margin: 0.5em 0;
+}
+.second {
+  display: flex;
+  flex-direction: column;
+  gap: 1em;
+}
+article {
+  background-color: var(--Very-Dark-Magenta);
+  padding: 1.5em;
+  border-radius: 0.5em;
+}
+article p {
+  color: var(--Light-Grayish-Magenta);
+  text-align: left;
+  margin-bottom: 0;
+}
+.header {
+  display: flex;
+  gap: 1.5em;
+  margin-bottom: 1em;
+}
+.header img {
+  height: 40px;
+  width: 40px;
+  border-radius: 50%;
+}
+.header p {
+  margin: 0;
+  font-weight: 700;
+  color: var(--White);
+}
+.header .verified {
+  color: var(--Soft-Pink);
+}
+
+@media (min-width: 48rem) {
+  body {
+    background-image: url(./images/bg-pattern-top-desktop.svg),
+      url(./images/bg-pattern-bottom-desktop.svg);
+    background-position: top, bottom;
+    background-repeat: repeat-x, repeat-x;
+  }
+  main {
+    padding: 2rem 3rem;
+  }
+  .hero-wrap {
+    display: flex;
+    justify-content: space-between;
+    margin-bottom: 6em;
+  }
+  .hero {
+    width: 50%;
+  }
+  .hero h1 {
+    text-align: left;
+    width: 70%;
+    margin-left: 0;
+    margin-bottom: 1rem;
+    font-weight: 800;
+  }
+  .hero p {
+    text-align: left;
+    width: 80%;
+  }
+  .first {
+    margin: 4.5rem 0 0 0;
+    width: 60%;
+  }
+  .ratings {
+    display: flex;
+    padding: 0.5em 1em;
+    width: 80%;
+  }
+  .ratings p {
+    margin: 0;
+    font-weight: bold;
+  }
+  .stars img {
+    height: 20px;
+    width: 20px;
+  }
+  .ratings:nth-child(2) {
+    transform: translateX(2rem);
+  }
+  .ratings:nth-child(3) {
+    transform: translateX(4rem);
+  }
+  .second {
+    display: flex;
+    flex-direction: row;
+    gap: 1em;
+  }
+  article:nth-child(2) {
+    transform: translateY(-1rem);
+  }
+  article:nth-child(1) {
+    transform: translateY(-2rem);
+  }
+}
+@media (min-width: 90rem) {
+  main {
+    padding: 4rem 10rem;
+  }
+}
